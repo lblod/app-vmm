@@ -1,0 +1,15 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix mu: <http://mu.semte.ch/vocabularies/core/>.
+
+<http://lblod.data.gift/id/concept/d78f45df3040400f95204ef2a5076c67> a skos:Concept;
+    mu:uuid "d78f45df3040400f95204ef2a5076c67";
+    skos:prefLabel "Blue Deal";
+    skos:prefLabel "Blue Deal"@nl;
+    skos:definition "Actiepunten die in de VAP-codelijst onder de Blue Deal gegroepeerd zijn, naast de zes strategieën van het Vlaams Klimaatadaptatieplan 2030.";
+    skos:definition "Actiepunten die in de VAP-codelijst onder de Blue Deal gegroepeerd zijn, naast de zes strategieën van het Vlaams Klimaatadaptatieplan 2030."@nl;
+    skos:topConceptOf <http://lblod.data.gift/id/conceptscheme/vap-klimaatadaptatie-strategieen>;
+    skos:inScheme <http://lblod.data.gift/id/conceptscheme/vap-klimaatadaptatie-strategieen>.
+
+<http://lblod.data.gift/id/concept/ea1bf2ee5aad0ebe124fbe0d65ecf0b4> skos:broader <http://lblod.data.gift/id/concept/d78f45df3040400f95204ef2a5076c67>.
+<http://lblod.data.gift/id/concept/7b421c1eb85fa5937949c782cba63151> skos:broader <http://lblod.data.gift/id/concept/d78f45df3040400f95204ef2a5076c67>.
+<http://lblod.data.gift/id/concept/f3c142df02ee30746a5b2b5127b93293> skos:broader <http://lblod.data.gift/id/concept/d78f45df3040400f95204ef2a5076c67>.
